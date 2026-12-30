@@ -11,8 +11,8 @@ df['date'] = pd.to_datetime(df['date'], format='%Y-%m-%d', errors='coerce')
 holidays = [
     pd.to_datetime('2024-01-01'),
     pd.to_datetime('2024-01-06'),
-    pd.to_datetime('2024-04-20'),
-    pd.to_datetime('2024-04-21'),
+    pd.to_datetime('2024-03-31'),
+    pd.to_datetime('2024-04-01'),
     pd.to_datetime('2024-04-25'),
     pd.to_datetime('2024-05-01'),
     pd.to_datetime('2024-06-02')
